@@ -13,7 +13,6 @@
 │   └── gate-simulator/
 ├── pages/                   # Page Object
 ├── tests/                   # автотесты
-├── docs/issues/             # баг-репорты для GitHub Issues
 ├── artifacts/               # скриншоты, которые автотесты сохраняют при падении
 └── .github/workflows/ci.yml # CI на GitHub Actions
 ```
@@ -45,7 +44,9 @@ pytest -v
 
 ## Найденные дефекты
 
-1. [Покупка в кредит сохраняется как обычный платёж](docs/issues/issue-01-credit-saved-as-payment.md)
-2. [Отклонённая карта в кредите показывает «Успешно»](docs/issues/issue-02-credit-declined-shows-success.md)
+Баг-репорты оформлены в Issues репозитория:
+
+1. [Покупка в кредит сохраняется как обычный платёж](https://github.com/ManatovIvan/tpo-final-homework/issues/1)
+2. [Отклонённая карта в кредите показывает «Успешно»](https://github.com/ManatovIvan/tpo-final-homework/issues/2)
 
 На каждый дефект есть падающий автотест. Именно поэтому сборка в CI красная: тесты фиксируют текущее некорректное поведение сервиса.
